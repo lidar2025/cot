@@ -1,29 +1,29 @@
 {
   "XAU/USD": {
-    "date": "2026-12-21",
-    "openInterest": 370718,
+    "date": "2026-12-28",
+    "openInterest": 370175,
     "commercial": {
-      "long": 14914,
-      "short": 15765,
-      "net": -851,
+      "long": 17228,
+      "short": 16323,
+      "net": 905,
       "pct": 0
     },
     "managedMoney": {
-      "long": 129294,
-      "short": 23643,
-      "net": 105651,
+      "long": 127759,
+      "short": 23286,
+      "net": 104473,
       "pct": 28
     },
     "swapDealers": {
-      "long": 21819,
-      "short": 213165,
-      "net": -191346,
+      "long": 22958,
+      "short": 213848,
+      "net": -190890,
       "pct": -52
     },
     "other": {
-      "long": 90222,
-      "short": 26060,
-      "net": 64162,
+      "long": 84008,
+      "short": 22422,
+      "net": 61586,
       "pct": 17
     }
   }
